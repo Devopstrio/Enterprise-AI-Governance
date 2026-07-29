@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  enterprise-ai-governance:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - ENVIRONMENT=development
+      - LOG_LEVEL=DEBUG
+      - HALLUCINATION_THRESHOLD=0.35
+      - ENABLE_PII_REDACTION=true
