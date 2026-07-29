@@ -1,0 +1,4 @@
+# Codeowners for Enterprise AI Governance
+*         @Devopstrio/ai-governance-team
+/src/     @Devopstrio/python-architects
+/terraform/ @Devopstrio/platform-team
