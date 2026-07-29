@@ -1,0 +1,7 @@
+{
+  "model_output": "The product is a quantum computing framework built with Rust.",
+  "ground_truth_context": "The product is a cloud cost governance module written in Go.",
+  "hallucination_probability": 0.88,
+  "is_hallucination": true,
+  "confidence_level": "HIGH"
+}

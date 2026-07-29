@@ -1,0 +1,7 @@
+{
+  "is_safe": true,
+  "sanitized_prompt": "My email is [REDACTED_EMAIL] and SSN is [REDACTED_SSN]. Please process my request.",
+  "detected_pii_types": ["EMAIL", "SSN"],
+  "is_jailbreak_attempt": false,
+  "risk_reason": "Passed Safety Guardrail"
+}

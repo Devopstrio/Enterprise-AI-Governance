@@ -1,0 +1,10 @@
+{
+  "model_name": "recruitment-screening-v2",
+  "risk_category": "High-Risk",
+  "is_compliant": true,
+  "required_mitigations": [
+    "Implement Risk Management System (NIST AI RMF)",
+    "Conduct Data Governance & Quality Audit",
+    "Maintain Human Oversight (Human-in-the-Loop)"
+  ]
+}
