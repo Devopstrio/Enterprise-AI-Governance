@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ai-governance
+  labels:
+    name: ai-governance
+    app.kubernetes.io/managed-by: devopstrio

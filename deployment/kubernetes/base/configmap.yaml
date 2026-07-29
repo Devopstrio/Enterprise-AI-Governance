@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-governance-config
+  namespace: ai-governance
+data:
+  ENVIRONMENT: "production"
+  LOG_LEVEL: "INFO"
+  HALLUCINATION_THRESHOLD: "0.35"
+  ENABLE_PII_REDACTION: "true"
