@@ -1,0 +1,6 @@
+graph TD
+    UserPrompt["User Prompt / LLM Request"] --> Guardrail["Prompt Sanitizer Guardrail"]
+    Guardrail --> LLM["Enterprise LLM Service"]
+    LLM --> Evaluator["Hallucination & Faithfulness Evaluator"]
+    Evaluator --> Auditor["EU AI Act Compliance Auditor"]
+    Auditor --> GovernanceDashboard["AI Governance & Safety Dashboard"]

@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant User as Client / User Prompt
+    participant Guardrail as Input Sanitizer
+    participant LLM as Enterprise LLM
+    participant Evaluator as Hallucination Evaluator
+
+    User->>Guardrail: Submit Prompt Payload
+    Guardrail-->>User: Redact PII / Check Prompt Injection
+    Guardrail->>LLM: Pass Safe Sanitized Prompt
+    LLM-->>Evaluator: Return Model Output Response
+    Evaluator-->>User: Hallucination Risk Score & Final Response
